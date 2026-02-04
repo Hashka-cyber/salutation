@@ -1,0 +1,127 @@
+.history {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.history p {
+  margin: 4px 0;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* GAME BACKGROUND */
+body {
+  margin: 0;
+  font-family: "Orbitron", system-ui, sans-serif;
+  background: radial-gradient(
+    circle at top,
+    #2b1055,
+    #1a0826,
+    #05000a
+  );
+  color: #fff;
+  overflow: hidden;
+}
+
+/* MAIN CONTAINER */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}
+
+/* TITLE */
+h1 {
+  font-size: 2.5rem;
+  text-shadow: 0 0 12px #ff4dff;
+}
+
+/* XP BAR */
+.xp {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(90deg, #f1c40f, #ff9f1a);
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: #000;
+  font-weight: bold;
+  box-shadow: 0 0 10px #f1c40f;
+}
+
+/* HISTORY PANEL */
+.history {
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid #ff4dff;
+  box-shadow: 0 0 15px #ff4dff;
+  padding: 14px 22px;
+  border-radius: 12px;
+}
+
+/* TIMER */
+.timer {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #ff3b3b;
+  text-shadow: 0 0 20px #ff3b3b;
+  animation: pulse 1s infinite;
+}
+
+/* BUTTONS */
+button {
+  background: linear-gradient(135deg, #00f2ff, #00ff9c);
+  color: #000;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #00ff9c;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ff9c;
+}
+
+/* DEFUSE BUTTON (EXTRA GLOW) */
+.defuse {
+  background: linear-gradient(135deg, #00ff00, #7cff00);
+  box-shadow: 0 0 25px #00ff00;
+}
+
+/* STATES */
+.success {
+  color: #00ff9c;
+  text-shadow: 0 0 10px #00ff9c;
+}
+
+.fail {
+  color: #ff3b3b;
+  text-shadow: 0 0 10px #ff3b3b;
+}
+
+/* TIMER PULSE */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
